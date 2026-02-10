@@ -1,7 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Settings, Cpu, Layers } from 'lucide-react';
-import aboutBg from '../assets/about-bg.jpg'; // Leonardo kadhun ghetleli image
+import aboutBg from '../assets/about-bg.jpg'; 
+import maheshImg from '../assets/mahesh.jpeg';
 
 const About = () => {
   const highlights = [
@@ -38,11 +39,11 @@ const About = () => {
             
             <div className="relative p-2 bg-white/5 border border-white/10 rounded-3xl overflow-hidden backdrop-blur-sm group">
               <div className="absolute inset-0 bg-accent/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              <img 
-                src="src/assets/mahesh.jpeg" 
-                alt="Mahesh Surwase" 
-                className="w-full aspect-[4/5] object-cover rounded-2xl grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100"
-              />
+             <img 
+  src={maheshImg} 
+  alt="Mahesh Surwase" 
+  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700"
+/>
             </div>
           </motion.div>
 
